@@ -1,0 +1,6 @@
+{
+  "compilerOptions": {
+    "customConditions": ["@dierkens.dev/source"],
+    "composite": true
+  }
+}
